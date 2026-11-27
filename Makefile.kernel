@@ -30,7 +30,7 @@ NOSTDINC_FLAGS := \
 	$(CFLAGS)
 endif
 
-
+NOSTDINC_FLAGS += -DBACKPORT_I9100
 obj-y += compat/
 
 obj-$(CPTCFG_CFG80211) += net/wireless/

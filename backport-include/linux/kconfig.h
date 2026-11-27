@@ -24,6 +24,10 @@
 #undef IS_BUILTIN
 #define IS_BUILTIN(option) config_enabled(option)
 
+#ifndef IS_MODULE
+#define IS_MODULE(option) config_enabled(option##_MODULE)
+#endif
+
 #ifndef IS_REACHABLE
 /*
  * IS_REACHABLE(CONFIG_FOO) evaluates to 1 if the currently compiled

@@ -3,7 +3,8 @@
 
 #include <linux/version.h>
 
-#if (LINUX_VERSION_CODE >= KERNEL_VERSION(3,2,0))
+#if (LINUX_VERSION_CODE >= KERNEL_VERSION(3,2,0)) || \
+    defined(BACKPORT_I9100)
 #include_next <linux/export.h>
 #else
 #ifndef pr_fmt
